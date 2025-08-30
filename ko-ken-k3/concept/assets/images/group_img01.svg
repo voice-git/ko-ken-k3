@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="690" height="670" viewBox="0 0 690 670">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="長方形_11975" data-name="長方形 11975" width="86" height="86" fill="none" stroke="#4b4b4b" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="グループ_4994" data-name="グループ 4994" transform="translate(-17114 -6951)">
+    <g id="グループ_4989" data-name="グループ 4989" transform="translate(17414.846 7246.832)" clip-path="url(#clip-path)">
+      <path id="パス_16113" data-name="パス 16113" d="M84.252,42.376A41.876,41.876,0,1,1,42.376.5,41.878,41.878,0,0,1,84.252,42.376Z" transform="translate(0.625 0.624)" fill="none" stroke="#4b4b4b" stroke-miterlimit="10" stroke-width="1" stroke-dasharray="1.771 3.543"/>
+    </g>
+    <path id="パス_16213" data-name="パス 16213" d="M0,0H690V670H0Z" transform="translate(17114 6951)" fill="#fff" opacity="0"/>
+  </g>
+</svg>

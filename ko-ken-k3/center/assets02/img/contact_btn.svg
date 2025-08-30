@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="385" version="1.1" viewBox="0 0 305 385">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        stroke: #fff;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #6a8390;
+        stroke-linecap: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <!-- Generator: Adobe Illustrator 28.7.1, SVG Export Plug-In . SVG Version: 1.2.0 Build 142)  -->
+  <g>
+    <g id="_レイヤー_1" data-name="レイヤー_1">
+      <g id="_コンポーネント_40_1" data-name="コンポーネント_40_1">
+        <path id="_パス_214423" data-name="パス_214423" class="cls-1" d="M152.5,1.6179962C68.3270035,1.6179962,1.3000031,140.2180023,1.3000031,230.6230011s67.0270004,152.7590027,151.1999969,152.7590027,151.1999969-63.9089966,151.1999969-152.7590027S236.6730042,1.6179962,152.5,1.6179962Z"/>
+        <g id="_グループ_60987" data-name="グループ_60987">
+          <path id="_パス_128644" data-name="パス_128644" class="cls-2" d="M154.4639702,213.0779572l12.5769997-12.5769997-12.5769997-12.578001"/>
+          <path id="_パス_214424" data-name="パス_214424" class="cls-2" d="M167.0407257,200.4998322h-29.0820312"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

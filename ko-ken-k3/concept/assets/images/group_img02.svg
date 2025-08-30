@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="690" height="670" viewBox="0 0 690 670">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="長方形_6184" data-name="長方形 6184" width="302" height="302" fill="none" stroke="#4b4b4b" stroke-width="0.2"/>
+    </clipPath>
+  </defs>
+  <g id="グループ_4995" data-name="グループ 4995" transform="translate(-17114 -7791)">
+    <path id="パス_16109" data-name="パス 16109" d="M0,0H690V670H0Z" transform="translate(17114 7791)" fill="#fff" opacity="0"/>
+    <g id="グループ_4990" data-name="グループ 4990" transform="translate(17306.758 7979.261)">
+      <g id="グループ_4674" data-name="グループ 4674" clip-path="url(#clip-path)">
+        <path id="パス_9760" data-name="パス 9760" d="M136.633,111.666,95.937,11l-.687.277,40.694,100.658c.228-.095.459-.181.689-.271" transform="translate(-1.194 -0.145)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9761" data-name="パス 9761" d="M152.912,108.567c.124,0,.247.008.37.009V0h-.741V108.576c.123,0,.245-.009.37-.009" transform="translate(-1.912)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9762" data-name="パス 9762" d="M128.991,115.583,69.664,24.645l-.62.4,59.323,90.934c.205-.137.416-.266.624-.4" transform="translate(-0.865 -0.324)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9763" data-name="パス 9763" d="M116.57,127.522,27.188,66.08l-.42.609,89.374,61.436c.138-.2.286-.4.429-.6" transform="translate(-0.335 -0.868)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9764" data-name="パス 9764" d="M112.3,135.125,13.279,92.6l-.291.68L112,135.8c.1-.228.2-.451.3-.677" transform="translate(-0.163 -1.216)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9765" data-name="パス 9765" d="M109.487,143.9,3.9,122.736l-.146.725,105.595,21.17c.046-.243.088-.488.138-.728" transform="translate(-0.047 -1.612)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9766" data-name="パス 9766" d="M108.541,153.005c0-.124.008-.247.009-.37H0v.74H108.55c0-.124-.009-.246-.009-.37" transform="translate(0 -2.005)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9767" data-name="パス 9767" d="M122.121,121.017,45.933,43.34l-.528.519,76.18,77.669c.175-.175.358-.339.536-.511" transform="translate(-0.569 -0.569)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9768" data-name="パス 9768" d="M192.572,135.8l99.013-42.518-.292-.68-99.021,42.521c.1.226.2.449.3.677" transform="translate(-2.41 -1.216)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9769" data-name="パス 9769" d="M188.552,128.124l89.374-61.436-.42-.609-89.383,61.442c.141.2.29.4.429.6" transform="translate(-2.358 -0.868)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9770" data-name="パス 9770" d="M195.142,144.631l105.594-21.169-.145-.726L195,143.9c.05.242.092.486.138.728" transform="translate(-2.444 -1.612)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9771" data-name="パス 9771" d="M169.364,111.937,210.058,11.279,209.371,11l-40.7,100.664c.23.091.461.177.689.271" transform="translate(-2.114 -0.145)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9772" data-name="パス 9772" d="M161.481,109.449,182.208,2.881l-.727-.14L160.752,109.318c.242.044.488.082.729.13" transform="translate(-2.015 -0.036)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9773" data-name="パス 9773" d="M183.274,121.528l76.18-77.669-.529-.518-76.187,77.676c.178.172.361.337.536.511" transform="translate(-2.29 -0.569)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9774" data-name="パス 9774" d="M176.7,115.983,236.028,25.05l-.62-.4-59.327,90.938c.207.133.418.263.623.4" transform="translate(-2.207 -0.324)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9775" data-name="パス 9775" d="M144.809,109.319,124.08,2.741l-.728.141L144.079,109.45c.242-.049.487-.086.73-.13" transform="translate(-1.546 -0.036)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9776" data-name="パス 9776" d="M176.081,189.221l59.327,90.939.62-.4L176.7,188.821c-.205.137-.415.266-.623.4" transform="translate(-2.207 -2.48)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9777" data-name="パス 9777" d="M188.123,177.673l89.383,61.442.42-.609L188.552,177.07c-.138.2-.286.4-.429.6" transform="translate(-2.358 -2.326)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9778" data-name="パス 9778" d="M182.738,183.962l76.187,77.677.528-.519-76.179-77.669c-.175.175-.358.34-.536.511" transform="translate(-2.29 -2.41)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9779" data-name="パス 9779" d="M168.675,193.011l40.7,100.664.687-.277L169.364,192.74c-.228.094-.459.181-.689.271" transform="translate(-2.114 -2.532)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9780" data-name="パス 9780" d="M160.751,195.281,181.48,301.859l.728-.141L161.481,195.151c-.242.049-.487.086-.73.13" transform="translate(-2.015 -2.564)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9781" data-name="パス 9781" d="M192.272,170.32l99.021,42.522.291-.681-99.012-42.518c-.1.228-.2.451-.3.677" transform="translate(-2.41 -2.228)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9782" data-name="パス 9782" d="M195.9,152.635c0,.124.01.246.01.37s-.009.247-.01.37h108.55v-.74Z" transform="translate(-2.455 -2.005)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9783" data-name="パス 9783" d="M195,161.826l105.587,21.168.145-.726L195.142,161.1c-.046.243-.088.487-.138.728" transform="translate(-2.444 -2.116)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9784" data-name="パス 9784" d="M121.585,183.452,45.4,261.121l.528.518,76.188-77.676c-.178-.172-.361-.337-.536-.511" transform="translate(-0.569 -2.41)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9785" data-name="パス 9785" d="M152.912,196.008c-.125,0-.247-.008-.37-.009V304.575h.741V196c-.123,0-.246.009-.37.009" transform="translate(-1.912 -2.575)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9786" data-name="パス 9786" d="M109.349,161.1,3.754,182.268l.146.726,105.587-21.168c-.05-.242-.092-.486-.138-.728" transform="translate(-0.047 -2.116)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9787" data-name="パス 9787" d="M112,169.643,12.988,212.161l.292.68L112.3,170.32c-.1-.226-.2-.449-.3-.677" transform="translate(-0.163 -2.228)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9788" data-name="パス 9788" d="M116.142,177.07,26.768,238.506l.42.609,89.383-61.442c-.141-.2-.29-.4-.429-.6" transform="translate(-0.335 -2.326)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9789" data-name="パス 9789" d="M144.08,195.151,123.353,301.718l.727.141,20.73-106.578c-.243-.044-.489-.082-.73-.13" transform="translate(-1.546 -2.564)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9790" data-name="パス 9790" d="M128.367,188.821,69.044,279.755l.62.4,59.326-90.939c-.207-.133-.418-.263-.623-.4" transform="translate(-0.865 -2.48)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+        <path id="パス_9791" data-name="パス 9791" d="M135.944,192.74,95.25,293.4l.687.277,40.7-100.664c-.23-.091-.461-.177-.689-.271" transform="translate(-1.194 -2.532)" fill="#302d2c" stroke="#4b4b4b" stroke-width="0.2"/>
+      </g>
+    </g>
+  </g>
+</svg>

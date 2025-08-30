@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" height="30" viewBox="0 0 30 30">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="長方形_23406" data-name="長方形 23406" width="30" height="30" transform="translate(274 9978)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="マスクグループ_838" data-name="マスクグループ 838" transform="translate(-274 -9978)" clip-path="url(#clip-path)">
+    <path id="icon-youtube" d="M28.763,3.212a3.677,3.677,0,0,0-2.6-2.6C23.875,0,14.688,0,14.688,0S5.5,0,3.211.614a3.677,3.677,0,0,0-2.6,2.6A38.211,38.211,0,0,0,0,10.282a38.211,38.211,0,0,0,.614,7.07,3.679,3.679,0,0,0,2.6,2.6c2.291.614,11.477.614,11.477.614s9.187,0,11.478-.614a3.679,3.679,0,0,0,2.6-2.6,38.218,38.218,0,0,0,.614-7.07A38.218,38.218,0,0,0,28.763,3.212ZM11.751,14.689V5.875l7.632,4.407Z" transform="translate(274.312 9983.75)" fill="#fff"/>
+  </g>
+</svg>

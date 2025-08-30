@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" height="30" viewBox="0 0 30 30">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="長方形_23405" data-name="長方形 23405" width="30" height="30" transform="translate(203 9978)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="マスクグループ_837" data-name="マスクグループ 837" transform="translate(-203 -9978)" clip-path="url(#clip-path)">
+    <g id="icon-facebook" transform="translate(203.268 9978.357)">
+      <g id="グループ_8157" data-name="グループ 8157">
+        <path id="パス_30616" data-name="パス 30616" d="M29.463,14.737A14.729,14.729,0,0,1,17.038,29.286V18.995h3.43l.651-4.258H17.038V11.973a2.127,2.127,0,0,1,2.4-2.3H21.3V6.044A22.794,22.794,0,0,0,18,5.757c-3.363,0-5.565,2.04-5.565,5.731v3.248H8.693v4.258h3.738V29.286A14.73,14.73,0,0,1,14.409.01c.109-.01.213-.01.323-.01a14.721,14.721,0,0,1,13.54,8.928.974.974,0,0,1,.057.13A14.721,14.721,0,0,1,29.463,14.737Z" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>
